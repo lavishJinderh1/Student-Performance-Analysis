@@ -1,0 +1,36 @@
+==============================================================================
+                     STUDENT PERFORMANCE ANALYSIS REPORT                      
+==============================================================================
+
+Total students: 5
+Class average: 75.72
+Class topper(s): Priya Verma (93.20)
+
+RANK LIST
+------------------------------------------------------------------------------
+Rank  Roll    Name                   Total     Avg       %  Grade
+1     101     Priya Verma            466.0   93.20   93.20     A+
+2     103     Rohan Mehta            390.0   78.00   78.00      B
+2     104     Karan Singh            390.0   78.00   78.00      B
+4     105     Sneha Gupta            378.0   75.60   75.60      B
+5     102     Anil Kumar             269.0   53.80   53.80      D
+
+SUBJECT STATISTICS
+------------------------------------------------------------------------------
+Subject       Average  Highest   Lowest   Topper(s)
+Maths           73.80     95.0     48.0   Priya Verma
+Physics         73.80     92.0     45.0   Priya Verma
+Chemistry       75.20     90.0     62.0   Priya Verma
+English         80.80     94.0     70.0   Priya Verma
+CS              75.00     95.0     44.0   Priya Verma
+
+WEAK AREA DETECTION
+------------------------------------------------------------------------------
+Priya Verma (101): lowest in Chemistry (90.0) | no weak subject
+Rohan Mehta (103): lowest in Physics (75.0) | no weak subject
+Karan Singh (104): lowest in Maths (70.0) | no weak subject
+Sneha Gupta (105): lowest in Physics (72.0) | no weak subject
+Anil Kumar (102): lowest in CS (44.0) | NEEDS ATTENTION: Maths, Physics, CS
+
+Weak = below 50 marks, Failing = below 40 marks
+==============================================================================

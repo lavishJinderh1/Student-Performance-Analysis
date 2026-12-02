@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Performance Analysis System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Student Performance Analysis System</h1>
+    <p>2026CSAE100 - Computational Thinking &amp; Programming | Batch 112</p>
+</header>
+
+<nav>
+    <button id="btn-add" class="tab active" onclick="showSection('add')">Add Student</button>
+    <button id="btn-records" class="tab" onclick="showSection('records')">View Records</button>
+    <button id="btn-search" class="tab" onclick="showSection('search')">Search</button>
+    <button id="btn-report" class="tab" onclick="showSection('report')">Report</button>
+</nav>
+
+<main>
+
+    <!-- add student -->
+    <section id="sec-add">
+        <h2>Add Student</h2>
+        <form id="add-form" onsubmit="return addStudent(event)">
+            <div class="row">
+                <label>Name
+                    <input type="text" id="name" placeholder="e.g. Rahul Sharma">
+                </label>
+                <label>Roll Number
+                    <input type="text" id="roll" placeholder="e.g. 107">
+                </label>
+            </div>
+            <div class="row" id="marks-box"></div>
+            <button type="submit" class="main-btn">Save Student</button>
+        </form>
+        <p id="add-msg" class="msg"></p>
+    </section>
+
+    <!-- records -->
+    <section id="sec-records" class="hidden">
+        <h2>All Records</h2>
+        <div id="records-table"></div>
+        <button class="small-btn" onclick="downloadCSV()">Download CSV</button>
+        <button class="small-btn red" onclick="resetData()">Reset to sample data</button>
+    </section>
+
+    <!-- search -->
+    <section id="sec-search" class="hidden">
+        <h2>Search by Roll Number</h2>
+        <div class="row">
+            <input type="text" id="search-roll" placeholder="Enter roll number">
+            <button class="main-btn" onclick="searchStudent()">Search</button>
+        </div>
+        <div id="search-result"></div>
+    </section>
+
+    <!-- report -->
+    <section id="sec-report" class="hidden">
+        <h2>Analysis Report</h2>
+        <button class="main-btn" onclick="generateReport()">Analyse and Generate Report</button>
+        <button class="small-btn" onclick="downloadReport()">Download report.txt</button>
+        <div id="report-box"></div>
+    </section>
+
+</main>
+
+<footer>
+    Lavish Jinderh | Sia Pandey | Sai Bansal | Kanan Yadav | Vaishnavi Singh
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
